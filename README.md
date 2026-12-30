@@ -1,6 +1,6 @@
 # SheetReview
 
-[![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)](https://github.com/uniqueopensource/unique-sheetreview/pkgs/container/unique-sheetreview) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uniqueopensource/unique-sheetreview/blob/bf3832f723a7a3389bd642cfe7d8ecf5fcc22d03/SheetReview.ipynb) [![Launch Jupyter](https://img.shields.io/badge/Jupyter-launch-F37626?logo=jupyter&logoColor=white)](https://mybinder.org/v2/gh/uniqueopensource/unique-sheetreview/bf3832f723a7a3389bd642cfe7d8ecf5fcc22d03?urlpath=lab%2Ftree%2FSheetReview.ipynb) [![Open in VS Code](https://img.shields.io/badge/VS_Code-open-007ACC)](https://vscode.dev/github/uniqueopensource/unique-sheetreview/blob/bf3832f723a7a3389bd642cfe7d8ecf5fcc22d03/SheetReview.ipynb)
+[![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/unique-sheetreview?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/unique-sheetreview) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uniqueopensource/unique-sheetreview/blob/bf3832f723a7a3389bd642cfe7d8ecf5fcc22d03/SheetReview.ipynb) [![Launch Jupyter](https://img.shields.io/badge/Jupyter-launch-F37626?logo=jupyter&logoColor=white)](https://mybinder.org/v2/gh/uniqueopensource/unique-sheetreview/bf3832f723a7a3389bd642cfe7d8ecf5fcc22d03?urlpath=lab%2Ftree%2FSheetReview.ipynb) [![Open in VS Code](https://img.shields.io/badge/VS_Code-open-007ACC)](https://vscode.dev/github/uniqueopensource/unique-sheetreview/blob/bf3832f723a7a3389bd642cfe7d8ecf5fcc22d03/SheetReview.ipynb)
 
 ## Run the notebook
 
@@ -43,7 +43,7 @@ report.save_review_copy("orders_review.xlsx")
 No Python needed. From the folder with your CSV or XLSX file:
 
 ```sh
-docker run --rm -v "${PWD}:/data" ghcr.io/uniqueopensource/unique-sheetreview:0.1.0 orders.csv --output review.xlsx
+docker run --rm -v "${PWD}:/data" uniqueoss/unique-sheetreview:0.1.0 orders.csv --output review.xlsx
 ```
 
 The command is the same in Bash, zsh and PowerShell. Add `--required OrderID` or `--unique OrderID` to check a column.
